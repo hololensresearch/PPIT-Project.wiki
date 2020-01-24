@@ -1,4 +1,5 @@
 **Meeting:** 22.01.20, 10am, canteen
+
 **Attendees:** Eoin Wilki, Marcus Walsh, Anthony Moore, Damien Costello
 
 **Intro**
