@@ -1,6 +1,6 @@
 **Meeting:** 22.01.20, 10am, canteen
 
-**Attendees:** Eoin Wilki, Marcus Walsh, Anthony Moore, Damien Costello
+**Attendees:** Darragh Lally, Eoin Wilki, Marcus Walsh, Anthony Moore, Damien Costello
 
 **Intro**
 Our initial meeting was an introduction to the project idea Damien had for us. At present we have been merged as one group to research and implement an Augmented Reality Orthopedic Surgery tool, specific to Hip surgery.
