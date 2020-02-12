@@ -5,7 +5,7 @@
 Darragh, Anthony, Marcus, Eoin
 
 ### Overview:
-A meeting was held in advance of our appointment with the orthopedic surgeon on Thursday Afternoon. We briefly discussed the questions that we wanted to ask the surgeon and had a quick project update between the team. 
+A meeting was held in advance of our appointment with the orthopedic surgeon on Thursday afternoon. We briefly discussed the questions that we wanted to ask the surgeon and had a quick project update between the team. 
 
 ### Time Management
 We raised a good point about the level of time being put into the project and wanted us to structure our time a little better, as trying to balance the workload between 6 different subjects will get problematic if it is not managed correctly. Dividing the workload evenly between the team was important in this regard. We also agreed to try schedule our meetings a couple of days in advance and set an agenda for the meetings. 
