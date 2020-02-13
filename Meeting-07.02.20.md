@@ -2,7 +2,7 @@
 07.02.20, 1pm, Canteen
 
 ### Attendees: 
-Darragh, Anthony, Marcus, Eoin, Damien, Kevin
+Darragh, Anthony, Marcus, Eoin, Damien
 
 ### Overview:
 In light of our meeting with Kevin yesterday and having some time to re-think our objective, we had some concerns to bring to Damien. 
